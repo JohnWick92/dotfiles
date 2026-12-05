@@ -42,7 +42,7 @@ vim.api.nvim_create_autocmd('LspAttach', {
 
     -- Inlay hints (shows parameter names and inferred types inline)
     if client:supports_method('textDocument/inlayHint') then
-      vim.lsp.inlay_hint.enable(true, { bufnr = bufnr })
+      vim.lsp.inlay_hint.enable(false, { bufnr = bufnr })
     end
 
     -- CodeLens (shows references and actions above functions)
